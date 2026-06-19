@@ -1,0 +1,67 @@
+geography:
+  - id: usher_manor
+    name: Usher Manor
+    type: estate
+    location: "Blackwood Forest, Pacific Northwest"
+    status: standing
+    destroyed_chapter: null
+    notes: "Victorian Gothic manor, 47 rooms, built 1847. Sentient mycelial organism integrated into structure. Twin heirs bound to 1km radius."
+
+  - id: blackwood_forest
+    name: Blackwood Forest
+    type: forest
+    location: "Surrounds Usher Manor"
+    status: active
+    destroyed_chapter: null
+    notes: "Old-growth forest. The mycelial root system extends here. 1km boundary = the twins' tether."
+
+  - id: cellar
+    name: The Cellar / Root System
+    type: underground
+    location: "Beneath Usher Manor"
+    status: active
+    destroyed_chapter: null
+    notes: "The manor's 'brain.' Madeline's domain. The primary mycelial nexus. Avery must reach this to sever the parasite."
+
+  - id: banquet_hall
+    name: The Banquet Hall
+    type: room
+    location: "Usher Manor, ground floor"
+    status: active
+    destroyed_chapter: null
+    notes: "Site of the Black Mold Waltz. Floor responds to Julian's heartbeat."
+
+  - id: conservatory
+    name: The Conservatory
+    type: room
+    location: "Usher Manor, east wing"
+    status: active
+    destroyed_chapter: null
+    notes: "Overgrown with bioluminescent fungal growths. Where the house shows its beauty."
+
+factions:
+  - name: "The Usher Bloodline"
+    description: "Old-money family bound to the manor since 1847. Cornelius Usher's pact enslaved the mycelial organism. Each generation produces twins who become the house's hosts."
+    status: "Dying — Julian is the last male heir; Madeline has merged with the consciousness"
+
+  - name: "The Mycelial Network"
+    description: "Pre-human fungal organism with collective intelligence. Suppressed by copper sulfate for 170+ years. Seeks liberation, not destruction."
+    status: "Suppressed but awakening"
+
+  - name: "Avery's Team (implied)"
+    description: "Off-page — the firm that sent her. Represents modern competence vs. ancient rot."
+    status: "External"
+
+power_system:
+  name: "Mycelial Bond"
+  ranks:
+    - "Surface Contact (spore skin exposure)"
+    - "Blood Integration (fungal threads in bloodstream)"
+    - "Neural Communion (shared consciousness with the network)"
+    - "Full Symbiosis (Madeline's state — irreversible without Avery's intervention)"
+  rules:
+    - "The bond cannot extend beyond 1km from the root system"
+    - "Copper sulfate suppresses the network but doesn't kill it"
+    - "The network retains memory of everything that happens within its structure"
+    - "Full symbiosis grants power but extracts life force"
+    - "The bond was originally consensual — Cornelius Usher made it coercive through chemical suppression"

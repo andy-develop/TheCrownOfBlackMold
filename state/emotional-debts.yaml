@@ -1,0 +1,63 @@
+emotional_debts:
+  - id: ed1
+    creditor: julian
+    debtor: avery
+    description: "Julian pushed Avery away 'for her own safety' — condescending protection she didn't ask for"
+    added_chapter: 3
+    paid_chapter: null
+    paid_how: null
+    status: outstanding
+
+  - id: ed2
+    creditor: usher_manor
+    debtor: avery
+    description: "The house tried to consume Avery on first contact. She will make it regret that."
+    added_chapter: 4
+    paid_chapter: null
+    paid_how: null
+    status: outstanding
+
+  - id: ed3
+    creditor: avery
+    debtor: hargrove
+    description: "Hargrove's classist insults and attempted sabotage of Avery's work"
+    added_chapter: 2
+    paid_chapter: null
+    paid_how: null
+    status: outstanding
+
+  - id: ed4
+    creditor: madeline
+    debtor: julian
+    description: "Julian hid the truth about Madeline's full symbiosis from Avery"
+    added_chapter: 8
+    paid_chapter: null
+    paid_how: null
+    status: outstanding
+
+  - id: ed5
+    creditor: usher_manor
+    debtor: cornelius_usher
+    description: "170 years of forced servitude through copper sulfate suppression — the original sin"
+    added_chapter: 12
+    paid_chapter: null
+    paid_how: null
+    status: outstanding
+
+  - id: ed6
+    creditor: julian
+    debtor: avery
+    description: "Avery physically dominated Julian (pinned him to the table). He was humiliated AND aroused. He owes her submission."
+    added_chapter: 14
+    paid_chapter: null
+    paid_how: null
+    status: outstanding
+
+  - id: ed7
+    creditor: avery
+    debtor: madeline
+    description: "Madeline used fungal tendrils to touch Avery's face without consent. Avery will reciprocate this violation — on HER terms."
+    added_chapter: 10
+    paid_chapter: null
+    paid_how: null
+    status: outstanding

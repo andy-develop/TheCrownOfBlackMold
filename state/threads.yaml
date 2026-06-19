@@ -1,0 +1,90 @@
+threads:
+  - id: t1_pact_truth
+    description: "The truth of the Usher-Mycelium pact — was it covenant or coercion?"
+    planted_chapter: 1
+    planted_context: "Avery discovers old documents referencing 'the arrangement' — language is ambiguous"
+    resolved_chapter: null
+    resolved_how: null
+    importance: major
+    related_characters: [avery, julian, madeline, usher_manor]
+
+  - id: t2_twin_tether
+    description: "Why can't Julian and Madeline leave the 1km radius? What anchors them?"
+    planted_chapter: 2
+    planted_context: "Julian mentions he 'can't leave' without explanation"
+    resolved_chapter: null
+    resolved_how: null
+    importance: major
+    related_characters: [julian, madeline, usher_manor]
+
+  - id: t3_madeline_nature
+    description: "What is Madeline's true relationship with the house? She's not just a victim."
+    planted_chapter: 3
+    planted_context: "Madeline knows things she shouldn't about the house's behavior"
+    resolved_chapter: null
+    resolved_how: null
+    importance: major
+    related_characters: [madeline, usher_manor]
+
+  - id: t4_averys_motive
+    description: "Why did Avery really take this job? The money is too good for a simple restoration."
+    planted_chapter: 1
+    planted_context: "Avery's internal monologue hints at a personal connection to parasitic architecture"
+    resolved_chapter: null
+    resolved_how: null
+    importance: major
+    related_characters: [avery]
+
+  - id: t5_julian_defection
+    description: "Julian's gradual shift from pushing Avery away to willing subjugation to her"
+    planted_chapter: 5
+    planted_context: "First moment Julian defers to Avery's judgment instead of the house's"
+    resolved_chapter: null
+    resolved_how: null
+    importance: major
+    related_characters: [julian, avery]
+
+  - id: t6_copper_sulfate
+    description: "The copper sulfate suppression system — who installed it and why does it hurt the house?"
+    planted_chapter: 4
+    planted_context: "Avery finds pipes running copper sulfate solution through the walls"
+    resolved_chapter: null
+    resolved_how: null
+    importance: major
+    related_characters: [avery, usher_manor, hargrove]
+
+  - id: t7_queer_tension
+    description: "The intellectual and sexual tension between Avery and Madeline — predator vs. predator"
+    planted_chapter: 6
+    planted_context: "First direct encounter in the cellar; Madeline touches Avery's face with a fungal tendril"
+    resolved_chapter: null
+    resolved_how: null
+    importance: minor
+    related_characters: [avery, madeline]
+
+  - id: t8_cornelius_diary
+    description: "Cornelius Usher's hidden diary reveals the original pact was RAPE, not covenant"
+    planted_chapter: 12
+    planted_context: "Found behind a walled-up hearth in the east wing"
+    resolved_chapter: null
+    resolved_how: null
+    importance: major
+    related_characters: [avery, usher_manor]
+
+  - id: t9_greenhouse_heart
+    description: "The house's 'greenhouse' — the living heart of the manor that makes it truly alive"
+    planted_chapter: 8
+    planted_context: "Avery's frequency analyzer detects a rhythmic pulse from below the cellar"
+    resolved_chapter: null
+    resolved_how: null
+    importance: major
+    related_characters: [avery, usher_manor, madeline]
+
+  - id: t10_hargrove_secret
+    description: "Mrs. Hargrove knows more than she lets on — she's been feeding the suppression system"
+    planted_chapter: 7
+    planted_context: "Hargrove is seen refilling copper sulfate tanks at night"
+    resolved_chapter: null
+    resolved_how: null
+    importance: minor
+    related_characters: [hargrove, usher_manor]

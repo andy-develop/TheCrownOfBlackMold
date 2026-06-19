@@ -1,0 +1,14 @@
+timeline:
+  - chapter: 0
+    events:
+      - timestamp: "Before Chapter 1"
+        description: "Avery Corbin accepts a $2M contract to assess and restore Usher Manor. The offer came through a shell corporation. She doesn't know who hired her."
+        characters_involved: [avery]
+        note: "Entry point — the money was suspiciously good, and Avery knows it"
+
+  - chapter: 0
+    events:
+      - timestamp: "1847"
+        description: "Cornelius Usher makes a pact with the native mycelial organism. He suppresses it with copper sulfate and forces it to serve as the manor's structural foundation. The organism remembers everything."
+        characters_involved: [usher_manor]
+        note: "Original sin — this is what Avery will undo"

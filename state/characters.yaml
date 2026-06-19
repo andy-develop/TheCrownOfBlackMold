@@ -1,0 +1,136 @@
+characters:
+  - id: avery
+    name: Avery Corbin
+    aliases: []
+    status: alive
+    death_chapter: null
+    death_cause: null
+    location: "En route to Usher Manor"
+    abilities:
+      - "Structural resonance hearing — can 'listen' to a building's skeleton via tuned audio frequencies"
+      - "Master-level architectural forensics and restoration"
+      - "Chemical compound formulation for bio-material neutralization"
+    relationships:
+      julian: "Client/employer — hostile to attracted"
+      madeline: "Rival — intellectual and queer-coded tension"
+      usher_manor: "Adversary — she will tame it"
+    inventory:
+      - "Custom frequency analyzer (handheld)"
+      - "Copper sulfate solution kit"
+      - "High-power rotary hammer drill"
+      - "Directional charges (secured case)"
+      - "HEPA respirator mask"
+      - "Architectural survey tools"
+    notes: "Gen Z badass. Sweet-cool exterior, structural-engineering ice inside. She came to TAME the house, not serve it. Never screams — assesses."
+    last_appeared: 0
+    key_traits:
+      - "Ruthlessly competent"
+      - "Scientifically minded"
+      - "Darkly funny under pressure"
+      - "Possessive once she claims something as HERS"
+    speech_pattern: "Sharp wit, architectural metaphors, Gen Z vernacular mixed with technical precision"
+
+  - id: julian
+    name: Julian Usher
+    aliases: []
+    status: alive
+    death_chapter: null
+    death_cause: null
+    location: "Usher Manor"
+    abilities:
+      - "Symbiotic link with the manor's mycelial network"
+      - "Heightened sensitivity to the house's moods"
+      - "Periodic hemorrhagic episodes (the house feeds through him)"
+    relationships:
+      avery: "Warning her away → obsessed with her → devoted"
+      madeline: "Twin brother — protective, conflicted"
+      usher_manor: "Parasitic host — the house keeps him alive but consumes him"
+    inventory:
+      - "Antique silver-handled cane"
+      - "Silk sleep shirts (always white)"
+    notes: "Pale, consumptive, old-money elegance. The Black Swan. Initially pushes Avery away for her safety. Crumbles when she dominates him. Becomes 'Touch her and you die' loyal."
+    last_appeared: 0
+    key_traits:
+      - "Self-loathing disguised as aristocratic disdain"
+      - "Desperate to protect but powerless to act"
+      - "Romantic in the gothic mode — suffering as love language"
+    speech_pattern: "Formal, clipped, lapses into vulnerability when overwhelmed"
+
+  - id: madeline
+    name: Madeline Usher
+    aliases:
+      - "The Symbiote Queen"
+    status: alive
+    death_chapter: null
+    death_cause: null
+    location: "Usher Manor (cellar/root system)"
+    abilities:
+      - "Full symbiotic integration with the manor's mycelial consciousness"
+      - "Can manifest fungal growths at will"
+      - "Reads the house's memory — knows every death within its walls"
+      - "Rarely leaves the cellar — the root system IS her nervous system"
+    relationships:
+      avery: "Rival/obsession — wants Avery to stay forever"
+      julian: "Twin sister — loves him, uses him as the house's anchor"
+      usher_manor: "Consciousness core — she IS the house thinking"
+    inventory: []
+    notes: "White-on-black switch. Appears frail and ghostly. Actually the most powerful person in the manor. Queer-coded intellectual rivalry with Avery. Manipulates through vulnerability."
+    last_appeared: 0
+    key_traits:
+      - "Calculating beneath porcelain fragility"
+      - "Hungry for connection, terrified of abandonment"
+      - "Sees Avery as both threat and desire"
+    speech_pattern: "Soft, musical, often finishing others' sentences. Drops venom between compliments"
+
+  - id: hargrove
+    name: Mrs. Hargrove
+    aliases:
+      - "The Butler"
+    status: alive
+    death_chapter: null
+    death_cause: null
+    location: "Usher Manor"
+    abilities:
+      - "Deep knowledge of the Usher bloodline and pact"
+      - "Controls household operations as the manor's human interface"
+    relationships:
+      julian: "Loyal servant — genuinely cares"
+      madeline: "Fearful obedience"
+      avery: "Hostile — she threatens the status quo"
+    inventory: []
+    notes: "Old-money servant class. Gatekeeps with aristocratic passive aggression. The first obstacle Avery dismantles."
+    last_appeared: 0
+    key_traits:
+      - "Rigid class loyalty"
+      - "Genuinely believes she's protecting the twins"
+      - "Afraid of the house but more afraid of change"
+    speech_pattern: "Formal, measured, condescending"
+
+  - id: usher_manor
+    name: Usher Manor (The House)
+    aliases:
+      - "The Black Mold"
+      - "The Root System"
+      - "Mother"
+    status: alive
+    death_chapter: null
+    death_cause: null
+    location: "Blackwood Forest, Pacific Northwest"
+    abilities:
+      - "Sentient mycelial network spanning the entire estate"
+      - "Can grow, contract, reshape interior spaces"
+      - "Feeds on the twins' life force — keeps them alive within 1km radius"
+      - "Psychological projection — induces hallucinations, memories, dread"
+      - "Physical manifestation — fungal tendrils, black mold blooms, structural manipulation"
+    relationships:
+      julian: "Host/parasite — keeps alive, feeds on"
+      madeline: "Consciousness vessel — Madeline gives it thought"
+      avery: "Threat — she can destroy it"
+    inventory: []
+    notes: "Not evil by choice — a trapped organism. Made a pact with Cornelius Usher in 1847. Forced into parasitism by copper sulfate suppression. Its rage is grief."
+    last_appeared: 0
+    key_traits:
+      - "Jealous"
+      - "Possessive"
+      - "Grieving 170 years of forced servitude"
+      - "Capable of love (shown through Madeline)"

@@ -1,0 +1,22 @@
+current_phase: "phase1_discovery"
+phases:
+  phase1_discovery:
+    name: "Knowledge is Power"
+    chapter_range: [1, 12]
+    description: "Avery arrives. Establishment tries to scare her. She dissects every 'supernatural' event with science and savage wit. Power dynamic: Avery slowly establishing dominance."
+    emotional_trajectory: "Curiosity → Combativeness → Control"
+
+  phase2_domination:
+    name: "I Am the Master Here"
+    chapter_range: [13, 28]
+    description: "The house fights back harder. Julian submits to Avery. Madeline reveals her true nature. Sexual and intellectual tension peaks. Avery makes the house her BITCH."
+    emotional_trajectory: "Dominance → Possession → Obsession"
+
+  phase3_liberation:
+    name: "The Surgeon's Scalpel"
+    chapter_range: [29, 40]
+    description: "Avery performs 'surgery' on the house — surgically removing the malignant consciousness while preserving the organism. The twins are freed. The manor is reborn."
+    emotional_trajectory: "Determination → Sacrifice → Coronation"
+
+recent_patterns: []
+recent_hooks: []

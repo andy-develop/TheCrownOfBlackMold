@@ -1,0 +1,12 @@
+mode: auto
+sprint_pace: fast
+arc_phases:
+  phase1_discovery:
+    chapters: "1-12"
+    target_tension: 6
+  phase2_domination:
+    chapters: "13-28"
+    target_tension: 8
+  phase3_liberation:
+    chapters: "29-40"
+    target_tension: 9

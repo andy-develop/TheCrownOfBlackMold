@@ -1,0 +1,32 @@
+rules:
+  - id: r1_tether
+    description: "Twins cannot survive beyond 1km from the root system. Their bond is biological, not psychological — leaving triggers organ failure."
+    severity: hard
+
+  - id: r2_copper
+    description: "Copper sulfate suppresses the mycelial network but does not kill it. Prolonged suppression causes the network to become aggressive when awoken."
+    severity: hard
+
+  - id: r3_memory
+    description: "The mycelial network retains perfect memory of everything within its structure since 1847. It cannot forget, and it cannot lie about what it remembers."
+    severity: hard
+
+  - id: r4_madeline_fusion
+    description: "Madeline is the house's consciousness. She cannot be separated from the network without killing both her and the house. Avery must find a way to NEUTER the consciousness, not destroy it."
+    severity: hard
+
+  - id: r5_no_supernatural
+    description: "Everything in this novel is biological/mycelial. No ghosts, no demons, no magic. The 'supernatural' is misidentified biology. Avery's genius is RECOGNIZING this."
+    severity: hard
+
+  - id: r6_satisfaction
+    description: "Avery must win. Not through luck, not through sacrifice — through COMPETENCE. Every victory must be earned through her architectural/biological expertise. No deus ex machina."
+    severity: hard
+
+  - id: r7_body_horror
+    description: "Every body horror moment must contain one line of beauty or tenderness. Horror without wonder is gratuitous. The fungus is not a monster — it's a prisoner."
+    severity: soft
+
+  - id: r8_gen_z_voice
+    description: "Avery speaks like a Gen Z woman who knows she's the smartest person in the room. Dark humor, architectural roasts, zero deference to old money."
+    severity: soft
